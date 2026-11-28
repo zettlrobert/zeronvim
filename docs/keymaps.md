@@ -48,6 +48,7 @@ Almost all keymaps live in `lua/config/keymaps.lua`. Exceptions:
 | `<leader>ap` | Toggle Copilot (global) |
 | `<leader>am` | Toggle Minuet local AI completion |
 | `<leader>aA` | Toggle all AI providers at once |
+| `<A-y>` (insert) | Ask only Minuet now, even while its automatic suggestions are off |
 
 Copilot and Minuet start disabled. See [ai.md](ai.md).
 
