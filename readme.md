@@ -4,7 +4,7 @@ A personal Neovim configuration built on Neovim 0.12's native features: `vim.lsp
 built-in diagnostics and treesitter, with plugins only where Neovim has no answer of its own. Plugins are managed by
 [lazy.nvim](https://lazy.folke.io/), and most of them load on first use, so startup stays fast.
 
-What is in it, by area: [docs/features.md](docs/features.md).
+What is in it, by area: [docs/features.md](docs/features.md). Open work: [TODO.md](TODO.md).
 
 ## Highlights
 
