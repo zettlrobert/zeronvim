@@ -20,8 +20,3 @@ Open work for this config. Detailed plans live in the gitignored `.plan/` direct
   codediff.nvim is the VSCode-style alternative. Decide before review.nvim builds on it.
 - [ ] **Comment.nvim**: unmaintained since 2024-06. The native `gc` covers line comments, but not block comments
   (`gb`, `gbc`) or `gco` `gcO` `gcA`.
-
-## Repository
-
-- [ ] Make Forgejo the only push target and let it push-mirror to GitHub, like `githooks`.
-- [ ] Decide where the working copy lives (`~/.config/nvim` or `~/repositories/forgejo/zettlrobert/zeronvim`).

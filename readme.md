@@ -48,6 +48,13 @@ git clone git@github.com:zettlrobert/zeronvim.git ~/.config/zeronvim
 NVIM_APPNAME=zeronvim nvim
 ```
 
+On my own machines the repository lives in `~/repositories/forgejo/zettlrobert/zeronvim`, and `~/.config/nvim` is a
+symlink to it. Forgejo is the main remote and mirrors every push to GitHub:
+
+```sh
+ln -s ../repositories/forgejo/zettlrobert/zeronvim ~/.config/nvim
+```
+
 ## First steps
 
 | Do | To |
