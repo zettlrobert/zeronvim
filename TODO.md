@@ -20,8 +20,6 @@ Open work for this config. Detailed plans live in the gitignored `.plan/` direct
   codediff.nvim is the VSCode-style alternative. Decide before review.nvim builds on it.
 - [ ] **Comment.nvim**: unmaintained since 2024-06. The native `gc` covers line comments, but not block comments
   (`gb`, `gbc`) or `gco` `gcO` `gcA`.
-- [ ] **Unused helpers** in `lua/config/utils/`: `get_user`, `global_variable`, `protected_plugin_call`,
-  `get_current_working_directory`, `get_project_name`. Only the barrel references them.
 
 ## Repository
 

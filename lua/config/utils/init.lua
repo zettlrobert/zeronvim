@@ -11,11 +11,7 @@ from init.lua instead: source, lint_versions.
 ---@type table<string, { [1]: string, [2]: string? }>
 local exports = {
   copy_path = { "copy_path" },
-  get_current_working_directory = { "get_current_working_directory", "get_current_working_directory" },
-  get_project_name = { "get_project_name", "get_project_name" },
   get_system_binary = { "get_system_binary", "get_system_binary" },
-  get_user = { "get_user", "get_user" },
-  protected_plugin_call = { "protected_plugin_call", "protected_plugin_call" },
   is_presentation_markdown = { "is_presentation_markdown", "is_presentation_markdown" },
   toggle_lsp_server = { "lsp_toggle", "toggle_lsp_server" },
   toggle_spell = { "toggle_spell", "toggle_spell" },
